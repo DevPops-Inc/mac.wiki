@@ -1,1 +1,1 @@
-Welcome to the mac wiki!
+Welcome to the Mac wiki!
