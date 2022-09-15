@@ -1,5 +1,5 @@
 Please reach out on [LinkedIn](https://www.linkedin.com/in/vicphandevops/) if you have any questions or suggestions.  
 
-![Viccy_Commission](https://user-images.githubusercontent.com/66754143/189488522-948924f1-b8aa-4967-b09b-4bd86f7a4f8f.png)
+![Viccy Gray Background](https://user-images.githubusercontent.com/66754143/190478330-7b9426ea-ea4a-4de5-b51b-705051ad4438.JPG)
 
 
