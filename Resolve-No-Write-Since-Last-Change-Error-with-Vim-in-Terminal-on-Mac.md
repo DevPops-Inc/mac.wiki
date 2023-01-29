@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/185758961-fc55ff9c-d0cd-4179-b1a1-902ded084e60.png)
 
 
-•	Press “esc” key, type `:q!` and press “return” key to exit Vim without saving changes.  
+•	Press the <kbd>esc</kbd> key, type `:q!` and press the <kbd>return</kbd> key to exit Vim without saving changes.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/185758967-86c05335-3199-44f7-9c34-fbe4f7be863a.png)
 
