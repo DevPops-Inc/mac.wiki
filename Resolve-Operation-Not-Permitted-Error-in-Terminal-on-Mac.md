@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/187100073-794ad1d4-7973-40a2-9483-dca5f61c2380.png)
 
 
-•	Expand the Apple menu and select “System Preferences…” 
+•	Expand the Apple menu and select “System Preferences…” \
 •	
 ![image](https://user-images.githubusercontent.com/66754143/187100078-9b726ceb-8f35-4387-b9fe-2b264df49ee8.png)
 
@@ -33,12 +33,12 @@
 ![image](https://user-images.githubusercontent.com/66754143/187100123-47defecb-5c71-45db-80ba-084a4fe37a43.png)
 
 
-•	Press “command” and “Q” keys to quit System Preferences and go back to the terminal.  
+•	Press the <kbd>command</kbd> and <kbd>Q</kbd> keys to quit System Preferences and go back to the Terminal.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/187100133-a2964c6c-b9af-4c67-b8b1-fcc6ef1e5b2b.png)
 
 
-•	Type `ls` and press “return” key to list contents of directory and there won’t be an error this time around.  
+•	Type `ls` and press <kbd>return</kbd> key to list contents of directory and there won’t be an error this time around.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/187100139-cacf56e3-17a2-43b3-987f-6f37244867d7.png)
 
