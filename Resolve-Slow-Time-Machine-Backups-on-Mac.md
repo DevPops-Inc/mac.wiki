@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/188488891-12ad40b6-6446-440a-9c99-e0dd698638dc.png)
 
 
-•	From the desktop, press “shift,” “command,” and “U” keys to launch the “Utilities” folder and double-click “Disk Utility” application.  
+•	From the desktop, press <kbd>shift</kbd>, <kbd>command</kbd>, and <kbd>U</kbd> keys to launch the “Utilities” folder and double-click “Disk Utility” application.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/188488909-2f4d9913-14b2-4f51-8b85-bd2f03480b60.png)
 
