@@ -3,7 +3,7 @@
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/66754143/194718890-c8e52e90-18f7-4159-9145-504c5ebf528b.png">
 
 
-•	Type `open -a “Visual Studio Code.app”` and press the “return” key to launch Visual Studio Code.  
+•	Type `open -a “Visual Studio Code.app”` and press the <kbd>return</kbd> key to launch Visual Studio Code.  
 •	
 <img width="406" alt="image" src="https://user-images.githubusercontent.com/66754143/194718891-c157daee-5e80-4491-804e-508e88a2e90a.png">
 
@@ -28,12 +28,12 @@
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/66754143/194718941-3465f15c-06f0-4bd3-bd58-f60f0483ddb2.png">
 
 
-•	Press the “command” and “S” keys to save the change.  
+•	Press the <kbd>command</kbd> and <kbd>S</kbd> keys to save the change.  
 •	
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/66754143/194718948-3cdf4f76-e181-4dea-a573-4a305ac64626.png">
 
 
-•	Return to the terminal, type `terraform plan` and press the “return” key and Terraform should run with the error now.  
+•	Return to the Terminal, type `terraform plan` and press the <kbd>return</kbd> key and Terraform should run with the error now.  
 •	
 <img width="512" alt="image" src="https://user-images.githubusercontent.com/66754143/194718956-e3528f44-84af-46b2-b7e4-5ab320d275b3.png">
 
