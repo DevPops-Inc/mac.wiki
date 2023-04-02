@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/66754143/222155100-c03e8f37-9204-4f23-8967-ed64d3168bb0.png)
 
 
-•	Go to where you’re performing the math logic in the editor, press the “return” key to create a new line, type `< math variable > = < math logic >` and press the “return” key again to declare a variable and set it as the math logic.  
+•	Go to where you’re performing the math logic in the editor, press the <kbd>return</kbd> key to create a new line, type `< math variable > = < math logic >` and press the <kbd>return</kbd> key again to declare a variable and set it as the math logic.  
 •	
 ![image](https://user-images.githubusercontent.com/66754143/222155120-65ba1428-7240-4906-ae2f-fc74784bfa5d.png)
 
