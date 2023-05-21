@@ -28,7 +28,7 @@
 <img width="400" alt="image" src="https://github.com/VicPhanDevOps/mac/assets/66754143/16f1dc01-aa50-4fe4-a4ee-4bbed2fec056">
 
 
-•	Typing `aws --version` and press the <kbd>return</kbd> key to sanity check the installation.  
+•	Type `aws --version` and press the <kbd>return</kbd> key to sanity check the installation.  
 •	
 <img width="400" alt="image" src="https://github.com/VicPhanDevOps/mac/assets/66754143/252460d9-b6db-45a3-9b1a-c5f2f2225f14">
 
