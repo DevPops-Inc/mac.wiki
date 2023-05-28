@@ -26,7 +26,7 @@
 ![image](https://github.com/VicPhanDevOps/mac/assets/66754143/3977c688-a1cc-4b3f-8541-aa2d37fb52a4)
 
 
-•	Type `print(< read variable > .read())` and press the <kbd>return</kbd> key to print the contents of the file in the shell.  
+•	Type `print(< read variable >.read())` and press the <kbd>return</kbd> key to print the contents of the file in the shell.  
 •	
 ![image](https://github.com/VicPhanDevOps/mac/assets/66754143/103be375-bcb5-437d-a4eb-2ac3b7cc5077)
 
