@@ -1,4 +1,4 @@
 I documented confirmed solutions for Mac here.  
 
-![GitHub Mega Vic](https://github.com/VicPhanDevOps/mac/assets/66754143/a234a815-fddb-4877-965a-7ecb38134101)
+<img width="400" height="600" alt="Vic Phan Legends" src="https://github.com/user-attachments/assets/45767f10-ce9d-4af2-b647-6f58acd126e5" />
 
